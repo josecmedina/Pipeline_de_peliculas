@@ -1,0 +1,30 @@
+{
+  "id": 9,
+  "title": "El último tranvía",
+  "release_date": "2025-09-19",
+  "runtime": 101,
+  "vote_average": 7.6,
+  "vote_count": 390,
+  "genres": [
+    {
+      "id": 1,
+      "name": "Drama"
+    },
+    {
+      "id": 5,
+      "name": "Suspenso"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 2,
+        "name": "Actor Dos"
+      },
+      {
+        "id": 5,
+        "name": "Actriz Cinco"
+      }
+    ]
+  }
+}

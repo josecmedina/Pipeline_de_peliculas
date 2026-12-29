@@ -1,0 +1,30 @@
+{
+  "id": 1,
+  "title": "El faro apagado",
+  "release_date": "2021-03-12",
+  "runtime": 104,
+  "vote_average": 7.1,
+  "vote_count": 320,
+  "genres": [
+    {
+      "id": 1,
+      "name": "Drama"
+    },
+    {
+      "id": 5,
+      "name": "Suspenso"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 1,
+        "name": "Actriz Uno"
+      },
+      {
+        "id": 2,
+        "name": "Actor Dos"
+      }
+    ]
+  }
+}

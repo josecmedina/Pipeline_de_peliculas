@@ -1,0 +1,26 @@
+{
+  "id": 2,
+  "title": "Lunes otra vez",
+  "release_date": "2022-07-01",
+  "runtime": 92,
+  "vote_average": 6.2,
+  "vote_count": 210,
+  "genres": [
+    {
+      "id": 2,
+      "name": "Comedia"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 3,
+        "name": "Actriz Tres"
+      },
+      {
+        "id": 4,
+        "name": "Actor Cuatro"
+      }
+    ]
+  }
+}

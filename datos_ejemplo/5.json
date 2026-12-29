@@ -1,0 +1,30 @@
+{
+  "id": 5,
+  "title": "Mi vecino el robot",
+  "release_date": "2024-06-21",
+  "runtime": 96,
+  "vote_average": 6.8,
+  "vote_count": 430,
+  "genres": [
+    {
+      "id": 2,
+      "name": "Comedia"
+    },
+    {
+      "id": 3,
+      "name": "Ciencia ficción"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 4,
+        "name": "Actor Cuatro"
+      },
+      {
+        "id": 1,
+        "name": "Actriz Uno"
+      }
+    ]
+  }
+}

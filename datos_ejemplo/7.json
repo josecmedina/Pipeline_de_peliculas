@@ -1,0 +1,26 @@
+{
+  "id": 7,
+  "title": "Cartas a nadie",
+  "release_date": "2022-10-14",
+  "runtime": 0,
+  "vote_average": 8.1,
+  "vote_count": 150,
+  "genres": [
+    {
+      "id": 1,
+      "name": "Drama"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 3,
+        "name": "Actriz Tres"
+      },
+      {
+        "id": 1,
+        "name": "Actriz Uno"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": 8,
+  "title": "Tres pasajes a Marte",
+  "release_date": "2025-05-02",
+  "runtime": 124,
+  "vote_average": 6.5,
+  "vote_count": 720,
+  "genres": [
+    {
+      "id": 3,
+      "name": "Ciencia ficción"
+    },
+    {
+      "id": 2,
+      "name": "Comedia"
+    }
+  ],
+  "credits": {
+    "cast": [
+      {
+        "id": 6,
+        "name": "Actor Seis"
+      },
+      {
+        "id": 4,
+        "name": "Actor Cuatro"
+      },
+      {
+        "id": 1,
+        "name": "Actriz Uno"
+      }
+    ]
+  }
+}
